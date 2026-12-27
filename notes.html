@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In My Own Words | Arsalan Yaghoubi</title>
+    <meta name="description" content="Arsalan Yaghoubi's personal experiences with AI models: small experiments and observations on AI safety, clinical AI, and conversational AI.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;600&family=Noto+Nastaliq+Urdu:wght@500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="notes-page">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="site-nav" aria-label="Main">
+        <div class="wrap">
+            <a href="index.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>&nbsp; Back to Main Page</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="notes-header">
+        <div class="wrap">
+            <h1>In My Own Words</h1>
+            <p>Here I discuss my personal experiences with AI models that I found cool or interesting at the time. Everything is either already published or just a small experiment I did along the way. Many of these ideas and insights have probably been studied before, so don't expect breakthroughs.&emsp;<span class="wink" role="img" aria-label="winking smiley"><span class="open">:</span><span class="shut">;</span>)</span></p>
+        </div>
+    </header>
+
+    <div class="wrap topics-layout">
+        <details class="topics" open>
+            <summary>Topics</summary>
+            <nav id="topic-list" aria-label="Topics"></nav>
+        </details>
+        <main id="main" class="notes">
+
+            <!-- Newest first. For each new write-up: copy one whole <article>...</article>,
+                 paste it above the others, and change the topic, dates, link, title and text. -->
+
+            <article class="note" data-topic="AI Safety">
+                <time datetime="2026-12-25">December 25, 2026</time>
+                <h2><a href="posts/speech-act-theory.html">AI Safety and Different Levels of Harm</a></h2>
+                <p>For me, one of the most interesting (and most confusing) parts of building safe AI chatbots so far has been the most fundamental stage of the project: defining what counts as "harmful" and "safe" in the context of clinical trial consent forms. Along the way, I found three different types of harm, some more overt than others. To explain them, I'll borrow from Speech Act Theory. It didn't, on its own, lead to an optimal rubric, but it gave me a much clearer understanding of the problem. </p>
+            </article>
+
+        </main>
+    </div>
+
+    <footer id="contact">
+        <div class="wrap">
+            <h2>Contact</h2>
+            <div>
+                <ul class="links">
+                    <li><a class="email-link" href="index.html#book" data-user="ayaghoubi" data-domain="luc.edu" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/arsalan-yaghoubi-766911119/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+                    <li><a href="https://github.com/arsalanyaghoubi" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+                    <li><a href="https://scholar.google.com/citations?user=glSNnggAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a></li>
+                </ul>
+                <p class="updated">Last updated December 2026</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+// Builds the email link here so the full address isn't in the page source
+document.querySelectorAll('.email-link').forEach(function (link) {
+    link.href = 'mailto:' + link.dataset.user + '@' + link.dataset.domain;
+});
+
+// Topics bar: builds itself from the list of posts on this page
+(function () {
+    var bar = document.querySelector('.topics');
+    var list = document.getElementById('topic-list');
+    var groups = {};
+
+    document.querySelectorAll('.note').forEach(function (post) {
+        var title = post.querySelector('h2 a');
+        if (!title) return;
+        var topic = post.dataset.topic || 'Other';
+        if (!groups[topic]) {
+            var heading = document.createElement('h3');
+            heading.textContent = topic;
+            groups[topic] = document.createElement('ul');
+            list.append(heading, groups[topic]);
+        }
+        var link = document.createElement('a');
+        link.href = title.href;
+        link.textContent = title.textContent;
+        var item = document.createElement('li');
+        item.append(link);
+        groups[topic].append(item);
+    });
+
+    // Starts closed on phones and tablets
+    if (window.innerWidth <= 900) bar.open = false;
+})();
+</script>
+</body>
+</html>

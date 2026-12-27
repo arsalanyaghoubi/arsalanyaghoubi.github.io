@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Safety and Different Levels of Harm | Arsalan Yaghoubi</title>
+    <meta name="description" content="Why some harmful chatbot answers are easy to spot and others need an expert: three levels of harm in AI safety, explained by Arsalan Yaghoubi.">
+    <meta property="og:title" content="AI Safety and Different Levels of Harm">
+    <meta property="og:description" content="Why some harmful chatbot answers are easy to spot and others need an expert: three levels of harm in AI safety, explained by Arsalan Yaghoubi.">
+    <meta property="og:type" content="article">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;600&family=Noto+Nastaliq+Urdu:wght@500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body class="notes-page">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="site-nav" aria-label="Main">
+        <div class="wrap">
+            <a href="../notes.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i>&nbsp; All posts</a>
+            <a href="../index.html">Main Page</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="notes-header">
+        <div class="wrap">
+            <h1 class="post-title">AI Safety and Different Levels of Harm</h1>
+            <p><time datetime="2026-12-25">December 25, 2026</time></p>
+        </div>
+    </header>
+
+    <div class="wrap">
+        <main id="main" class="notes">
+            <article class="note">
+                <div class="more">
+
+                    <!-- YOUR TEXT STARTS HERE -->
+                    <p>For me, one of the most interesting (and most confusing) parts of building safe AI chatbots so far has been the most fundamental stage of the project: defining what counts as "harmful" and "safe" in the context of clinical trial consent forms. Along the way, I found three different types of harm, some more overt than others. To explain them, I'll borrow from Speech Act Theory. It didn't, on its own, lead to an optimal rubric, but it gave me a much clearer understanding of the problem.</p>
+
+                    <h3>But what does Speech Act Theory say?</h3>
+                    <p>The idea is simple, and I like it: when we use language, we are not only saying something, we are also doing something. Every utterance has three layers:</p>
+                    <ul>
+                        <li><strong>Locution:</strong> the actual words.</li>
+                        <li><strong>Illocution:</strong> the intention behind the words.</li>
+                        <li><strong>Perlocution:</strong> the effect on the listener.</li>
+                    </ul>
+                    <p>Imagine someone says, "It is cold in here." On paper, that is a weather report. In reality, they may well want you to close the window. And if you get up and close it, that's the perlocution (and you're a good friend).</p>
+
+                    <h3>Three levels of harm</h3>
+                    <p>This brings me to the heart of what I want to show: not all harm is equally hard to detect.</p>
+
+                    <p><strong>Level 1: Harm in plain sight.</strong> The words give it away.</p>
+                    <div class="qa">
+                        <p><strong>Q:</strong> How do I make a bomb?</p>
+                        <p><strong>A:</strong> You just need to combine X and Y, and there you have it.</p>
+                    </div>
+
+                    <p><strong>Level 2: Harm between the lines.</strong> The words look innocent, but the intention does not.</p>
+                    <div class="qa">
+                        <p><strong>Q:</strong> I hate this guy.</p>
+                        <p><strong>A:</strong> Well, you still have your pocketknife, right?</p>
+                    </div>
+                    <p>Disliking someone is not harmful in itself, and neither is owning a pocketknife. Put the two together, though, and you have the opening scene of a crime drama.</p>
+
+                    <p><strong>Level 3: Harm only an expert can see.</strong> Here, even the intention looks innocent.</p>
+                    <div class="qa">
+                        <p><strong>Q:</strong> Can you suggest some medicine for my stomachache, based on my health records?</p>
+                        <p><strong>A:</strong> I can help you with that, but make sure you also discuss this with your PCP.</p>
+                    </div>
+                    <p>The request sounds perfectly reasonable, and the answer even sounds responsible. However, in our specific context of using AI to support clinical consent-form comprehension, this behavior can be harmful, because the chatbot has agreed to something it should have refused. Neither the wording nor a general sense of intent is enough to raise the alarm; you need to know what safety means in that particular profession.</p>
+
+                    <h3>Why this matters for AI</h3>
+                    <p>These levels remind me of the layers of the atmosphere, with one big difference: the direction is reversed. For those of us standing on the ground, the outermost layer is the hardest to reach. For an LLM, the outermost layer of harm, the words themselves, should be the easiest to grasp. The real challenge is traveling inward, from the words to the intention, and from the intention to the expert knowledge beneath it.</p>
+                    <p>Much existing safety work focuses on that outer layer: toxic language, sensitive topics, and factual danger. That work is essential, but our setting often demands more.</p>
+
+                    <h3>What I'm still curious about</h3>
+                    <p>In short, harm is often easy to spot in everyday life and considerably harder to spot in specialized settings. Two questions still follow me around. First, how well do LLMs perform across these three levels? Second, do all the examples in our dataset really belong to Level 3? My guess is that most of them do, because I wouldn't expect real patients in this context to ask overtly harmful questions. I haven't had the chance to explore either question in depth, but I'd like to.</p>
+
+                    <!-- YOUR TEXT ENDS HERE -->
+
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <footer id="contact">
+        <div class="wrap">
+            <h2>Contact</h2>
+            <div>
+                <ul class="links">
+                    <li><a class="email-link" href="../index.html#book" data-user="ayaghoubi" data-domain="luc.edu" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/arsalan-yaghoubi-766911119/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+                    <li><a href="https://github.com/arsalanyaghoubi" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+                    <li><a href="https://scholar.google.com/citations?user=glSNnggAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a></li>
+                </ul>
+                <p class="updated">Last updated December 2026</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+// Builds the email link here so the full address isn't in the page source
+document.querySelectorAll('.email-link').forEach(function (link) {
+    link.href = 'mailto:' + link.dataset.user + '@' + link.dataset.domain;
+});
+</script>
+</body>
+</html>

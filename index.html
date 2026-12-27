@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arsalan Yaghoubi | AI Safety, Clinical &amp; Conversational AI</title>
+    <meta name="description" content="PhD student at Loyola University Chicago working on AI safety and ethics, clinical AI, and conversational AI, including safe chatbots for patients.">
+    <meta property="og:title" content="Arsalan Yaghoubi | AI Safety, Clinical &amp; Conversational AI">
+    <meta property="og:description" content="PhD student at Loyola University Chicago working on AI safety and ethics, clinical AI, and conversational AI, including safe chatbots for patients.">
+    <meta property="og:type" content="profile">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;600&family=Noto+Nastaliq+Urdu:wght@500&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <nav class="site-nav" aria-label="Main">
+        <div class="wrap">
+            <a href="#about">About</a>
+            <a href="#research">Research</a>
+            <a href="#education">Education</a>
+            <a href="#talks">Talks and Posters</a>
+            <a class="own-words" href="notes.html">In My Own Words</a>
+            <a href="#mentoring">Student Collaborators</a>
+            <a class="book-light" href="#book">Book with Me</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="photo">
+                <span aria-hidden="true">AY</span>
+                <img src="./images/image_1.jpg" alt="Portrait of Arsalan Yaghoubi" width="200" height="250" onerror="this.remove()">
+            </div>
+            <div class="identity">
+                <h1>Arsalan Yaghoubi</h1>
+<!--                <p class="name-fa" lang="fa" dir="rtl">ارسلان یعقوبی</p>-->
+                <p class="position">PhD Student - Research Assistant<br>Computer Science, Loyola University Chicago</p>
+                <ul class="links">
+                    <li><a class="email-link" href="#book" data-user="ayaghoubi" data-domain="luc.edu" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/arsalan-yaghoubi-766911119/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+                    <li><a href="https://github.com/arsalanyaghoubi" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+                    <li><a href="https://scholar.google.com/citations?user=glSNnggAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a></li>
+                    <!-- Add these when ready:
+                    <li><a href="./cv.pdf">CV</a></li>
+                    <li><a href="YOUR-SCHOLAR-URL" target="_blank" rel="noopener">Google Scholar</a></li>
+                    -->
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="wrap page">
+    <main id="main">
+        <section id="about">
+            <h2>About</h2>
+            <div>
+                <p class="lead"> I'm doing my PhD in Computer Science - AI at Loyola University Chicago, with a focus on
+                    AI safety and ethics, Clinical AI, and Conversational AI. </p>
+                <div class="more">
+                <p>I'm a member of the ALIS Lab, where I'm supervised by <a href="https://www.dmitriydligach.com/">Prof. Dmitriy Dligach</a>.
+                    My research focuses on the safety of AI chatbots in clinical environments. I currently work on evaluating and improving the safety of
+                    chatbots that help patients understand clinical consent forms, in collaboration with leading institutions including Harvard Medical School, Massachusetts General Hospital, and Dana-Farber Cancer Institute.</p>
+                <p>My background combines Computer Science, Artificial Intelligence, and Computational Linguistics.
+                    Before beginning my PhD, I worked as a Data Scientist at a legal
+                    tech startup, where I developed and deployed AI agents for legal applications.
+                    During my master's studies, I focused on developing emotion-aware conversational AI models. </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="research">
+    <h2>Research</h2>
+    <dl class="themes">
+        <div>
+            <dt>Safe and Reliable AI Chatbots for Clinical Consent <span>(2025–Present)</span></dt>
+            <dd>
+                <div class="more">
+                    <p>A clinical consent form (also called an informed consent form) is a document provided to patients before they participate in a clinical study or research trial. It explains the study's purpose, procedures, potential risks and benefits, available alternatives, confidentiality protections, and participants' rights.</p>
+                    <p>However, clinical consent forms are often lengthy, jargon-heavy, and difficult for patients to understand. Furthermore, questions can arise before and after study visits, outside the initial consent conversation, when research team members may not be readily available to provide clarification.</p>
+                    <p>As a team, our goal is to develop safe and reliable AI chatbots that help patients better understand clinical consent forms. Achieving this requires several steps: defining safety and unsafety through a structured evaluation rubric, developing classifiers to detect safe and unsafe responses, investigating the underlying causes of unsafe behavior, including model-level safety limitations and broader contextual factors, and designing and evaluating solutions to address these vulnerabilities.</p>
+                    <p>Ultimately, our objective is to establish safeguards that make AI systems reliable enough for deployment in high-stakes environments, such as hospitals.</p>
+                </div>
+            </dd>
+        </div>
+        <div>
+            <dt>Emotion-Aware Conversational AI <span>(2022–2023)</span></dt>
+            <dd>
+                <div class="more">
+                    <p>Emotion-aware conversational AI refers to chatbots that recognize how a person feels and respond accordingly. The same words can carry very different emotions: "Ok!" may signal excitement after "I will join you tonight," but sadness after "I may not catch up with you this afternoon."</p>
+                    <p>This project began just before ChatGPT was released, when GPT-2 was still one of the most popular open language models for researchers to train and adapt. At the time, many conversational models struggled to respond with empathy: they could produce fluent text, but they had no reliable way to pick up on the emotion behind a message.</p>
+                    <p>As a team, our goal was to post-train GPT-2 to respond to the same message differently depending on the emotion conveyed in the written conversation. Achieving this required several steps: we combined multiple datasets of everyday dialogue, developed classifiers that identified the sentiment and then the specific emotion of each message, investigated which parts of the earlier conversation provided the most useful context, and trained GPT-2 to use those emotional cues in its replies.</p>
+                    <p>Ultimately, we found that both sentiment and conversational context made emotion recognition more accurate, a step toward more natural, coherent, and empathetic human-AI conversations.</p>
+                    <p>You can read about the details of this work <a href="https://drive.google.com/file/d/1MDMf_4JWt5zzI3sM54RQcwvBdwYmYo6Z/view?usp=drive_link">here</a>.</p>
+                </div>
+            </dd>
+        </div>
+        <div>
+            <dt>Argumentation and Argument Mining in Academic Writing <span>(2018–2020)</span></dt>
+            <dd>
+                <div class="more">
+                    <p>A meta-analysis is a study that combines the results of many earlier studies to draw broader conclusions about a research question. Writing one requires strong argumentation: authors must make claims, support them with evidence, and address opposing views.</p>
+                    <p>However, little was known about how researchers in applied linguistics build these arguments. Previous work had focused mainly on student essays, often analyzed by hand, while published academic writing had received far less attention.</p>
+                    <p>As a team, our goal was to use argument mining, a set of AI techniques for automatically identifying the parts of an argument, to understand how meta-analyses persuade their readers. Achieving this required several steps: we collected meta-analyses from leading applied linguistics journals, annotated their introductions for claims, counterclaims, rebuttals, and supporting data, trained neural models to recognize these components, and investigated why some, such as counterclaims and rebuttals, were harder to detect.</p>
+                    <p>Ultimately, we found that these introductions were highly argumentative, and that a simpler distinction between claims and premises worked better for our models than the full set of components. The project brought a new genre of text to argument mining research and offered insights for teaching academic writing.</p>
+                    <p>You can read about the details of this work <a href="https://drive.google.com/file/d/1OI52SuC0fCScwcxiL3TOb7_IPY98DF8E/view?usp=drive_link">here</a>.</p>
+                    <p>You can also access the dataset generated for this work <a href="https://doi.org/10.48316/I5XP0-8q6KQ">here</a>.</p>
+                </div>
+            </dd>
+        </div>
+    </dl>
+</section>
+
+        <!-- PUBLICATIONS: remove these comment markers and fill in your papers, newest first.
+             Then add <a href="#publications">Publications</a> to the menu at the top.
+        <section id="publications">
+            <h2>Publications</h2>
+            <ul class="papers">
+                <li>
+                    <a class="title" href="PAPER-URL">Paper title</a>
+                    <p>First Author, <strong>Arsalan Yaghoubi</strong>, Last Author</p>
+                    <p><em>Venue</em>, 2026</p>
+                    <p><a href="PDF-URL">PDF</a> <a href="CODE-URL">Code</a></p>
+                </li>
+            </ul>
+        </section>
+        -->
+
+        <section id="education">
+            <h2>Education</h2>
+            <!-- Add degree names and years here where they are missing. -->
+            <ul class="entries">
+                <li><strong>Loyola University Chicago</strong><p>PhD in Computer Science, in progress. Graduate Research Assistant with Prof. Dmitriy Dligach.</p></li>
+                <li><strong>Brandeis University</strong><p>M.Sc. in Computational Linguistics</p></li>
+                <li><strong>Iran University of Science and Technology</strong><p>M.A. in Linguistics, minor in Computer Science</p></li>
+                <li><strong>University of Kashan</strong><p>B.A., English Literature</p></li>
+            </ul>
+        </section>
+
+        <section id="honors">
+            <h2>Honors</h2>
+            <ul class="rows">
+                <li><span>2021, 2022</span><p>Merit Scholarship, Brandeis University (awarded twice)</p></li>
+                <li><span>2018</span><p>Full scholarship, Iran University of Science and Technology</p></li>
+                <li><span>2018</span><p>Ranked 69th among more than 10,000 participants in Iran's national graduate entrance exam</p></li>
+            </ul>
+        </section>
+
+        <section id="talks">
+            <h2>Talks and Posters</h2>
+            <ul class="entries">
+                <li><span>Mar 2026</span><strong>Poster: Approaches to Building Safe Chatbots for High-Stakes Environments</strong><p>Salon '26, Loyola University Chicago · </p></li>
+                <li><span>Mar 2026</span><strong>Lightning Talk: A Clinical AI Assistant for Cancer Patients</strong><p>Automation in the Workforce: Ethics, AI, and the Reconfiguration of Labor, Loyola University Chicago ·</p></li>
+                <li><span>Aug 2025</span><strong>Talk: The Vexing Symptoms of a Linguist in the World of AI</strong><p>Iran University of Science and Technology ·</p></li>
+            </ul>
+        </section>
+
+        <section id="mentoring">
+            <h2>Student Collaborators</h2>
+            <div>
+                <p>I've had the pleasure of working with these students, and I've learned as much from them as I hope they have from me.</p>
+            <ul data-show="0">
+                <li><a href="https://www.linkedin.com/in/liam-daniel-murphy/" target="_blank" rel="noopener">Liam Murphy</a>, Graduate Student, Summer–Fall 2026</li>
+                <li><a href="https://www.linkedin.com/in/syed-aqueel/" target="_blank" rel="noopener">Syed (Abdul-Samad) Aqueel</a>, Graduate Student, Summer–Fall 2026</li>
+            </ul>
+            </div>
+        </section>
+
+        <section id="book">
+            <h2>Book with Me</h2>
+            <div>
+                <p>I'm always happy to talk about research, possible collaborations, or anything related to AI. Pick a time that works for you.</p>
+                <a class="book-button" href="https://bookings.cloud.microsoft/book/ScheduleaTimewithArsalanYaghoubi@loyolauniversitychicago.onmicrosoft.com/s/UbPjyKa52U2fSBK4qHREDQ2?ismsaljsauthenabled" target="_blank" rel="noopener">Schedule a Meeting</a>
+            </div>
+        </section>
+
+        <!-- GALLERY: remove these comment markers once you have photos.
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <img src="./images/photo.jpg" alt="Describe the photo">
+            </div>
+        </section>
+        -->
+    </main>
+
+    <aside class="lab" id="lab">
+    <div class="lab-inner">
+        <h2>News</h2>
+        <ul tabindex="0" aria-label="News">
+            <li><time datetime="2026-12">Dec 2026</time><p>Welcomed a second group of graduate collaborators to our PCORI project.</p></li>
+            <li><time datetime="2026-12">Dec 2026</time><p>Submitted our second PCORI project paper, "Models and Beyond".</p></li>
+            <li><time datetime="2026-05">May 2026</time><p>Submitted our first PCORI project paper, "ICON-Bench".</p></li>
+            <li><time datetime="2026-04">Apr 2026</time><p>Welcomed our first group of graduate collaborators to the PCORI project.</p></li>
+            <li><time datetime="2026-03">Mar 2026</time><p>Presented a poster at Salon '26 and gave a lightning talk on a clinical AI assistant for cancer patients.</p></li>
+            <li><time datetime="2025-09">Sep 2025</time><p>Began my research with Prof. Dmitriy Dligach at Loyola University Chicago.</p></li>
+        </ul>
+    </div>
+    </aside>
+    </div>
+
+
+    <footer id="contact">
+        <div class="wrap">
+            <h2>Contact</h2>
+            <div>
+                <ul class="links">
+                    <li><a class="email-link" href="#book" data-user="ayaghoubi" data-domain="luc.edu" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
+                    <li><a href="https://www.linkedin.com/in/arsalan-yaghoubi-766911119/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+                    <li><a href="https://github.com/arsalanyaghoubi" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+                    <li><a href="https://scholar.google.com/citations?user=glSNnggAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a></li>
+                </ul>
+                <p class="updated">Last updated December 2026</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+// Builds the email link here so the full address isn't in the page source
+document.querySelectorAll('.email-link').forEach(function (link) {
+    link.href = 'mailto:' + link.dataset.user + '@' + link.dataset.domain;
+});
+
+// Adds a Read more / Read less button after an element.
+function addMoreButton(element, setOpen) {
+    var open = false;
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'more-button';
+    function update() {
+        setOpen(open);
+        button.textContent = open ? 'Read less' : 'Read more';
+        button.setAttribute('aria-expanded', String(open));
+    }
+    button.addEventListener('click', function () {
+        open = !open;
+        update();
+    });
+    update();
+    element.after(button);
+}
+
+// Text blocks: <div class="more">
+document.querySelectorAll('.more').forEach(function (text) {
+    text.classList.add('short');
+    if (text.scrollHeight <= text.clientHeight + 2) {
+        text.classList.remove('short');   // already short, no button needed
+        return;
+    }
+    addMoreButton(text, function (open) {
+        text.classList.toggle('short', !open);
+    });
+});
+
+// Lists: <ul data-show="2"> shows the first 2 items until opened
+document.querySelectorAll('ul[data-show]').forEach(function (list) {
+    var extra = Array.from(list.children).slice(Number(list.dataset.show));
+    if (!extra.length) return;
+    addMoreButton(list, function (open) {
+        extra.forEach(function (item) {
+            item.style.display = open ? '' : 'none';
+        });
+        list.style.display = (open || Number(list.dataset.show) > 0) ? '' : 'none';
+    });
+});
+</script>
+</body>
+</html>

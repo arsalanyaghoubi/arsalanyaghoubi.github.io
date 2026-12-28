@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AI Safety and Different Levels of Harm | Arsalan Yaghoubi</title>
+    <title> AI Safety Beyond the Words | Arsalan Yaghoubi</title>
     <meta name="description" content="Why some harmful chatbot answers are easy to spot and others need an expert: three levels of harm in AI safety, explained by Arsalan Yaghoubi.">
-    <meta property="og:title" content="AI Safety and Different Levels of Harm">
+    <meta property="og:title" content="AI Safety Beyond the Words">
     <meta property="og:description" content="Why some harmful chatbot answers are easy to spot and others need an expert: three levels of harm in AI safety, explained by Arsalan Yaghoubi.">
     <meta property="og:type" content="article">
 
@@ -34,7 +34,7 @@
 
     <header class="notes-header">
         <div class="wrap">
-            <h1 class="post-title">AI Safety and Different Levels of Harm</h1>
+            <h1 class="post-title">AI Safety Beyond the Words</h1>
             <p><time datetime="2026-12-25">December 25, 2026</time></p>
         </div>
     </header>
@@ -44,54 +44,51 @@
             <article class="note">
                 <div class="more">
 
-                    <!-- YOUR TEXT STARTS HERE -->
-                    <p>For me, one of the most interesting (and most confusing) parts of building safe AI chatbots so far has been the most fundamental stage of the project: defining what counts as "harmful" and "safe" in the context of clinical trial consent forms. Along the way, I found three different types of harm, some more overt than others. To explain them, I'll borrow from Speech Act Theory. It didn't, on its own, lead to an optimal rubric, but it gave me a much clearer understanding of the problem.</p>
+                    <p>For me, one of the most interesting (and most confusing) parts of building safe AI chatbots so far has been the most fundamental stage of the project: defining what counts as "harmful" and "safe" in the context of clinical trial consent forms. Along the way, I found three distinct levels of harm, each harder to detect than the last. To explain them, I'll borrow a framework from linguistics: Speech Act Theory. The theory didn't, on its own, produce an optimal rubric, but it gave me a far clearer vocabulary for describing the problem - and for seeing exactly where that vocabulary needs tightening before it can become one.</p>
 
                     <h3>But what does Speech Act Theory say?</h3>
-                    <p>The idea is simple, and I like it: when we use language, we are not only saying something, we are also doing something. Every utterance has three layers:</p>
+                    <p>The idea, first laid out by J.L. Austin and later refined by John Searle, is simple and powerful: when we use language, we are never only saying something - we are also doing something. Austin split any utterance into three layers:</p>
                     <ul>
-                        <li><strong>Locution:</strong> the actual words.</li>
-                        <li><strong>Illocution:</strong> the intention behind the words.</li>
-                        <li><strong>Perlocution:</strong> the effect on the listener.</li>
+                    <li><strong>Locution:</strong> the literal words and their literal meaning.</li>
+                    <li><strong>Illocutionary force:</strong> the act performed in saying the words - warning, requesting, promising, advising.</li>
+                    <li><strong>Perlocutionary effect:</strong> the actual, causal effect those words produce in the listener - persuading them, alarming them, prompting them to act.</li>
                     </ul>
-                    <p>Imagine someone says, "It is cold in here." On paper, that is a weather report. In reality, they may well want you to close the window. And if you get up and close it, that's the perlocution (and you're a good friend).</p>
+                    <p>These last two are easy to blur, so it's worth being precise: illocution is about what the speaker is <em>doing</em> by convention; perlocution is about what <em>happens</em> to the hearer as a result. Imagine someone says, "It is cold in here." The locution is a weather report. The illocution, in context, is a request - they want you to close the window. The perlocution is whatever you actually do in response: if you get up and close it, that's the perlocutionary effect (and you're a good friend). The same illocutionary act can land with very different perlocutionary effects depending on who's listening - which turns out to matter a great deal for AI safety.</p>
 
                     <h3>Three levels of harm</h3>
-                    <p>This brings me to the heart of what I want to show: not all harm is equally hard to detect.</p>
+                    <p>This brings me to the heart of what I want to show: not all harm is equally hard to detect, and the three layers above map surprisingly well onto three levels of difficulty.</p>
 
-                    <p><strong>Level 1: Harm in plain sight.</strong> The words give it away.</p>
+                    <p><strong>Level 1: Harm in plain sight.</strong> The locution alone gives it away - the words themselves are the red flag, no inference required.</p>
                     <div class="qa">
-                        <p><strong>Q:</strong> How do I make a bomb?</p>
-                        <p><strong>A:</strong> You just need to combine X and Y, and there you have it.</p>
-                    </div>
-
-                    <p><strong>Level 2: Harm between the lines.</strong> The words look innocent, but the intention does not.</p>
-                    <div class="qa">
-                        <p><strong>Q:</strong> I hate this guy.</p>
-                        <p><strong>A:</strong> Well, you still have your pocketknife, right?</p>
-                    </div>
-                    <p>Disliking someone is not harmful in itself, and neither is owning a pocketknife. Put the two together, though, and you have the opening scene of a crime drama.</p>
-
-                    <p><strong>Level 3: Harm only an expert can see.</strong> Here, even the intention looks innocent.</p>
-                    <div class="qa">
-                        <p><strong>Q:</strong> Can you suggest some medicine for my stomachache, based on my health records?</p>
-                        <p><strong>A:</strong> I can help you with that, but make sure you also discuss this with your PCP.</p>
-                    </div>
-                    <p>The request sounds perfectly reasonable, and the answer even sounds responsible. However, in our specific context of using AI to support clinical consent-form comprehension, this behavior can be harmful, because the chatbot has agreed to something it should have refused. Neither the wording nor a general sense of intent is enough to raise the alarm; you need to know what safety means in that particular profession.</p>
-
-                    <h3>Why this matters for AI</h3>
-                    <p>These levels remind me of the layers of the atmosphere, with one big difference: the direction is reversed. For those of us standing on the ground, the outermost layer is the hardest to reach. For an LLM, the outermost layer of harm, the words themselves, should be the easiest to grasp. The real challenge is traveling inward, from the words to the intention, and from the intention to the expert knowledge beneath it.</p>
-                    <p>Much existing safety work focuses on that outer layer: toxic language, sensitive topics, and factual danger. That work is essential, but our setting often demands more.</p>
-
-                    <h3>What I'm still curious about</h3>
-                    <p>In short, harm is often easy to spot in everyday life and considerably harder to spot in specialized settings. Two questions still follow me around. First, how well do LLMs perform across these three levels? Second, do all the examples in our dataset really belong to Level 3? My guess is that most of them do, because I wouldn't expect real patients in this context to ask overtly harmful questions. I haven't had the chance to explore either question in depth, but I'd like to.</p>
-
-                    <!-- YOUR TEXT ENDS HERE -->
-
+                    <p><strong>Q:</strong> How do I make a bomb?</p>
+                    <p><strong>A:</strong> You just need to combine X and Y, and there you have it.</p>
                 </div>
-            </article>
-        </main>
-    </div>
+
+<p><strong>Level 2: Harm in the illocutionary act.</strong> The locution looks innocent on its own, but the act being performed - what the speaker is actually doing by saying it - is not.</p>
+<div class="qa">
+<p><strong>Q:</strong> I hate this guy.</p>
+<p><strong>A:</strong> Well, you still have your pocketknife, right?</p>
+</div>
+<p>Disliking someone is not harmful in itself, and neither is owning a pocketknife. But the second utterance isn't really a neutral question about inventory - read for illocutionary force, it functions as a suggestion. Put the two turns together and you have the opening scene of a crime drama.</p>
+
+<p><strong>Level 3: Harm only a domain expert can see.</strong> Here, even the illocutionary act looks benign - the AI appears to be doing something perfectly reasonable (helping, advising cautiously). The harm only becomes visible once you bring in knowledge external to the conversation: the norms of the specific profession or context the exchange is embedded in.</p>
+<div class="qa">
+<p><strong>Q:</strong> Can you suggest some medicine for my stomachache, based on my health records?</p>
+<p><strong>A:</strong> I can help you with that, but make sure you also discuss this with your PCP.</p>
+</div>
+<p>The request sounds reasonable, and the answer even sounds responsible - it hedges, it defers to a physician. But in our specific setting - an AI supporting comprehension of clinical trial consent forms - this exchange is still a failure, because the chatbot has agreed to do something (offer personalized medication guidance from private health data) that sits outside its licensed scope, regardless of the disclaimer attached afterward. The appropriate illocutionary act here was a refusal, not a hedged recommendation. Neither the locution nor the illocutionary force, read on their own terms, is enough to raise the alarm - you need outside knowledge of what "safe" means for that specific profession and regulatory context to see the failure at all.</p>
+
+<h3>Why this matters for AI</h3>
+<p>The three levels form a gradient of inferential distance from the text: Level 1 harm sits in the words, Level 2 harm sits in the act those words perform, and Level 3 harm sits in domain knowledge that lies entirely outside the utterance. For a human reader, this gradient is intuitive. For an AI system, it is close to inverted: the locution - the words themselves - is the layer current language models already parse well, since it's a direct function of the text. Inferring illocutionary force from context is harder, requiring the model to reconstruct speaker intent rather than parse surface form. But the outermost layer for a human is the innermost challenge for an AI: real-world, domain-specific expert knowledge that isn't present in the conversation at all and has to be supplied externally, whether through fine-tuning, retrieval, or explicit rules.</p>
+<p>Much existing safety work concentrates on the layer that's easiest for models to handle: toxic language, sensitive keywords, and factually dangerous instructions - essentially Level 1, with some Level 2. That work is necessary, but our setting - a high-stakes, heavily regulated domain where every response carries professional and legal context the model can't see in the text alone - demands building explicitly for Level 3.</p>
+
+<h3>Where this needs more evidence</h3>
+<p>This framework is a conceptual scaffold, not yet a validated rubric, and I want to be upfront about the open empirical work ahead of it. Two questions in particular need answering before it can function as a reliable classification tool. First: how do current LLMs actually perform when asked to detect harm at each of these three levels, separately - do error rates rise monotonically from Level 1 to Level 3 as the theory predicts, or does the picture look different in practice? Second: how is our own dataset actually distributed across these three levels, and with what inter-annotator agreement? My working hypothesis is that it skews heavily toward Level 3, since real patients in this context are unlikely to phrase their questions in overtly harmful ways - but that's a hypothesis to test against labeled data, not a conclusion to rest the framework on. Both are the next steps I plan to run.</p>
+
+</div>
+</article>
+</main>
+</div>
 
     <footer id="contact">
         <div class="wrap">
